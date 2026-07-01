@@ -23,7 +23,7 @@ const Footer: React.FC = () => {
           
           <hr style={{ borderColor: 'rgba(255,255,255,0.1)', margin: '3rem 0' }} />
           
-          <div style={{ display: 'grid', gridTemplateColumns: '1.5fr 1fr 1fr 1.5fr', gap: '2rem', marginBottom: '3rem' }}>
+          <div className="footer-grid-4">
             {/* Brand */}
             <div>
               <div className="logo mb-2">

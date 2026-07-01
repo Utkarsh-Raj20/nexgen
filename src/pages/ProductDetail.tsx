@@ -43,7 +43,7 @@ const ProductDetail: React.FC = () => {
 
   return (
     <div className="page-transition">
-      <div className="page-header" style={{ padding: '120px 0 60px' }}>
+      <div className="page-header">
         <div className="container">
           <Breadcrumb items={[
             { label: 'Home', to: '/' },
