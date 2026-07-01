@@ -62,15 +62,15 @@ const Footer: React.FC = () => {
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
                 <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
                   <MapPin size={16} color="var(--primary-color)" style={{ marginTop: '3px', flexShrink: 0 }} />
-                  <span style={{ opacity: 0.7, fontSize: '0.9rem' }}>Ludhiana, Punjab, India</span>
+                  <span style={{ opacity: 0.7, fontSize: '0.9rem', lineHeight: 1.5 }}>Shri Jagjit Building, Jeewan Nagar Road<br/>Ludhiana, Punjab 141010</span>
                 </div>
-                <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'center' }}>
-                  <Phone size={16} color="var(--primary-color)" style={{ flexShrink: 0 }} />
-                  <span style={{ opacity: 0.7, fontSize: '0.9rem' }}>+91 12345 67890</span>
+                <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
+                  <Phone size={16} color="var(--primary-color)" style={{ flexShrink: 0, marginTop: '3px' }} />
+                  <span style={{ opacity: 0.7, fontSize: '0.9rem', lineHeight: 1.5 }}>+91-82838-17515<br/>+91-96461-65514</span>
                 </div>
-                <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'center' }}>
-                  <Mail size={16} color="var(--primary-color)" style={{ flexShrink: 0 }} />
-                  <span style={{ opacity: 0.7, fontSize: '0.9rem' }}>info@nexgenprototype.com</span>
+                <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
+                  <Mail size={16} color="var(--primary-color)" style={{ flexShrink: 0, marginTop: '3px' }} />
+                  <span style={{ opacity: 0.7, fontSize: '0.9rem', lineHeight: 1.5 }}>info@nexgenprototype.com<br/>www.nexgenprototype.com</span>
                 </div>
               </div>
             </div>

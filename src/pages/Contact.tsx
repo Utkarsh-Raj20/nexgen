@@ -30,7 +30,7 @@ const Contact: React.FC = () => {
                   </div>
                   <div>
                     <h4 style={{ margin: 0 }}>Location</h4>
-                    <p style={{ margin: 0, color: '#666' }}>Ludhiana, Punjab, India</p>
+                    <p style={{ margin: 0, color: '#666', lineHeight: 1.6 }}>Shri Jagjit Building, Jeewan Nagar Road<br/>Ludhiana, Punjab 141010</p>
                   </div>
                 </div>
                 
@@ -40,7 +40,7 @@ const Contact: React.FC = () => {
                   </div>
                   <div>
                     <h4 style={{ margin: 0 }}>Phone</h4>
-                    <p style={{ margin: 0, color: '#666' }}>+91 12345 67890</p>
+                    <p style={{ margin: 0, color: '#666', lineHeight: 1.6 }}>+91-82838-17515<br/>+91-96461-65514</p>
                   </div>
                 </div>
                 
@@ -49,8 +49,8 @@ const Contact: React.FC = () => {
                     <Mail size={24} />
                   </div>
                   <div>
-                    <h4 style={{ margin: 0 }}>Email</h4>
-                    <p style={{ margin: 0, color: '#666' }}>info@nexgenprototype.com</p>
+                    <h4 style={{ margin: 0 }}>Email & Web</h4>
+                    <p style={{ margin: 0, color: '#666', lineHeight: 1.6 }}>info@nexgenprototype.com<br/>www.nexgenprototype.com</p>
                   </div>
                 </div>
               </div>
